@@ -1,0 +1,29 @@
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore model files and weights
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+offload_cache/
+Data/phi3_marketing_qlora/
+Data/phi3_marketing_qlora*/ 
+__pycache__/
+*.log
+
+# Ignore system/cache files
+.DS_Store
+*.pyc
+*.pyo
+*.tmp
+*.swp
+.cache/
+logs/
+
+# Ignore Hugging Face cache
+~/
+huggingface/
+C:/Users/Mujtaba/.cache/huggingface/
